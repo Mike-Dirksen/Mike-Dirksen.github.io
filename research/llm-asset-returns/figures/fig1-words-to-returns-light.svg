@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 214" role="img" aria-labelledby="t d" font-family="Inter, Helvetica Neue, Arial, sans-serif">
+<title id="t">From news text to an expected return</title>
+<desc id="d">A news article passes through a frozen language model, becomes a 4,096-number embedding, and a ridge regression maps that embedding to a next-day expected return.</desc>
+<rect width="780" height="214" fill="#f4efe6"/>
+<text x="20" y="30" font-size="11" letter-spacing="1.2" fill="#9b2226" font-weight="700">UNDERSTANDING LANGUAGE</text>
+<text x="476" y="30" font-size="11" letter-spacing="1.2" fill="#b5782e" font-weight="700">PREDICTING RETURNS</text>
+<path d="M20 38H456" stroke="#9b2226" stroke-width="2"/>
+<path d="M476 38H760" stroke="#b5782e" stroke-width="2"/>
+<rect x="20" y="54" width="132" height="112" rx="9" fill="#faf6ef" stroke="#ded5c6" stroke-width="1"/>
+<rect x="42.0" y="72" width="84" height="4" rx="2" fill="#6f665c" opacity=".55"/>
+<rect x="42.0" y="82" width="70" height="4" rx="2" fill="#6f665c" opacity=".55"/>
+<rect x="42.0" y="92" width="88" height="4" rx="2" fill="#6f665c" opacity=".55"/>
+<rect x="42.0" y="102" width="60" height="4" rx="2" fill="#6f665c" opacity=".55"/>
+<text x="86.0" y="130" text-anchor="middle" font-size="13" font-weight="600" fill="#1f1a16">News article</text>
+<text x="86.0" y="148" text-anchor="middle" font-size="10.5" fill="#6f665c">raw text</text>
+<path d="M156 110.0H168" stroke="#6f665c" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M164 106.0L169 110.0L164 114.0" fill="none" stroke="#6f665c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="172" y="54" width="132" height="112" rx="9" fill="#faf6ef" stroke="#ded5c6" stroke-width="1"/>
+<circle cx="216.0" cy="78" r="3.4" fill="#6f665c" opacity=".6"/>
+<circle cx="238.0" cy="78" r="3.4" fill="#6f665c" opacity=".6"/>
+<circle cx="260.0" cy="78" r="3.4" fill="#6f665c" opacity=".6"/>
+<circle cx="216.0" cy="90" r="3.4" fill="#6f665c" opacity=".6"/>
+<circle cx="238.0" cy="90" r="3.4" fill="#6f665c" opacity=".6"/>
+<circle cx="260.0" cy="90" r="3.4" fill="#6f665c" opacity=".6"/>
+<circle cx="216.0" cy="102" r="3.4" fill="#6f665c" opacity=".6"/>
+<circle cx="238.0" cy="102" r="3.4" fill="#6f665c" opacity=".6"/>
+<circle cx="260.0" cy="102" r="3.4" fill="#6f665c" opacity=".6"/>
+<path d="M216.0 78L238.0 78" stroke="#6f665c" stroke-width=".6" opacity=".35"/>
+<path d="M216.0 78L238.0 90" stroke="#6f665c" stroke-width=".6" opacity=".35"/>
+<path d="M216.0 78L238.0 102" stroke="#6f665c" stroke-width=".6" opacity=".35"/>
+<path d="M216.0 90L238.0 78" stroke="#6f665c" stroke-width=".6" opacity=".35"/>
+<path d="M216.0 90L238.0 90" stroke="#6f665c" stroke-width=".6" opacity=".35"/>
+<path d="M216.0 90L238.0 102" stroke="#6f665c" stroke-width=".6" opacity=".35"/>
+<path d="M216.0 102L238.0 78" stroke="#6f665c" stroke-width=".6" opacity=".35"/>
+<path d="M216.0 102L238.0 90" stroke="#6f665c" stroke-width=".6" opacity=".35"/>
+<path d="M216.0 102L238.0 102" stroke="#6f665c" stroke-width=".6" opacity=".35"/>
+<path d="M238.0 78L260.0 78" stroke="#6f665c" stroke-width=".6" opacity=".35"/>
+<path d="M238.0 78L260.0 90" stroke="#6f665c" stroke-width=".6" opacity=".35"/>
+<path d="M238.0 78L260.0 102" stroke="#6f665c" stroke-width=".6" opacity=".35"/>
+<path d="M238.0 90L260.0 78" stroke="#6f665c" stroke-width=".6" opacity=".35"/>
+<path d="M238.0 90L260.0 90" stroke="#6f665c" stroke-width=".6" opacity=".35"/>
+<path d="M238.0 90L260.0 102" stroke="#6f665c" stroke-width=".6" opacity=".35"/>
+<path d="M238.0 102L260.0 78" stroke="#6f665c" stroke-width=".6" opacity=".35"/>
+<path d="M238.0 102L260.0 90" stroke="#6f665c" stroke-width=".6" opacity=".35"/>
+<path d="M238.0 102L260.0 102" stroke="#6f665c" stroke-width=".6" opacity=".35"/>
+<text x="238.0" y="130" text-anchor="middle" font-size="13" font-weight="600" fill="#1f1a16">Language model</text>
+<text x="238.0" y="148" text-anchor="middle" font-size="10.5" fill="#6f665c">frozen, not retrained</text>
+<path d="M308 110.0H320" stroke="#6f665c" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M316 106.0L321 110.0L316 114.0" fill="none" stroke="#6f665c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="324" y="54" width="132" height="112" rx="9" fill="#faf6ef" stroke="#ded5c6" stroke-width="1"/>
+<rect x="352.0" y="78.4" width="6" height="25.6" rx="1.5" fill="#6f665c" opacity=".6"/>
+<rect x="362.0" y="94.4" width="6" height="9.6" rx="1.5" fill="#6f665c" opacity=".6"/>
+<rect x="372.0" y="75.2" width="6" height="28.8" rx="1.5" fill="#6f665c" opacity=".6"/>
+<rect x="382.0" y="88.0" width="6" height="16.0" rx="1.5" fill="#6f665c" opacity=".6"/>
+<rect x="392.0" y="97.6" width="6" height="6.4" rx="1.5" fill="#6f665c" opacity=".6"/>
+<rect x="402.0" y="81.6" width="6" height="22.4" rx="1.5" fill="#6f665c" opacity=".6"/>
+<rect x="412.0" y="91.2" width="6" height="12.8" rx="1.5" fill="#6f665c" opacity=".6"/>
+<rect x="422.0" y="84.8" width="6" height="19.2" rx="1.5" fill="#6f665c" opacity=".6"/>
+<text x="390.0" y="130" text-anchor="middle" font-size="13" font-weight="600" fill="#1f1a16">Embedding</text>
+<text x="390.0" y="148" text-anchor="middle" font-size="10.5" fill="#6f665c">4,096 numbers</text>
+<path d="M460 110.0H472" stroke="#6f665c" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M468 106.0L473 110.0L468 114.0" fill="none" stroke="#6f665c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="476" y="54" width="132" height="112" rx="9" fill="#faf6ef" stroke="#ded5c6" stroke-width="1"/>
+<path d="M502.0 102L582.0 72" stroke="#6f665c" stroke-width="2" opacity=".7"/>
+<circle cx="508.0" cy="98" r="3" fill="#6f665c" opacity=".55"/>
+<circle cx="524.0" cy="90" r="3" fill="#6f665c" opacity=".55"/>
+<circle cx="538.0" cy="94" r="3" fill="#6f665c" opacity=".55"/>
+<circle cx="552.0" cy="82" r="3" fill="#6f665c" opacity=".55"/>
+<circle cx="566.0" cy="84" r="3" fill="#6f665c" opacity=".55"/>
+<circle cx="578.0" cy="74" r="3" fill="#6f665c" opacity=".55"/>
+<text x="542.0" y="130" text-anchor="middle" font-size="13" font-weight="600" fill="#1f1a16">Ridge regression</text>
+<text x="542.0" y="148" text-anchor="middle" font-size="10.5" fill="#6f665c">learns the weights</text>
+<path d="M612 110.0H624" stroke="#6f665c" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M620 106.0L625 110.0L620 114.0" fill="none" stroke="#6f665c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="628" y="54" width="132" height="112" rx="9" fill="#faf6ef" stroke="#ded5c6" stroke-width="1"/>
+<text x="694.0" y="98" text-anchor="middle" font-size="26" fill="#1f1a16" font-family="JetBrains Mono, Menlo, monospace">E[r]</text>
+<text x="694.0" y="130" text-anchor="middle" font-size="13" font-weight="600" fill="#1f1a16">Expected return</text>
+<text x="694.0" y="148" text-anchor="middle" font-size="10.5" fill="#6f665c">next-day forecast</text>
+<text x="390" y="200" text-anchor="middle" font-size="10.5" fill="#6f665c">Only the regression is fitted to returns. The language model is used as-is.</text>
+</svg>
