@@ -9,7 +9,7 @@
 
 <h2 id="independence">A slight problem with independence</h2>
 <p>The individual keystrokes are independent. The events that the word appears starting at successive keystrokes, however, are not.</p>
-<p>To see why this matters, let’s temporarily give our monkey a considerably smaller keyboard with just two keys, H and T. Our monkey is now, effectively, a fair coin.</p>
+<p>To see why this matters, let’s temporarily give our monkey a considerably smaller keyboard with just two keys, H and T. Our monkey is now, effectively, a fair coin. So...</p>
 <p>Which sequence would you rather wait for: HHH or HHT?</p>
 <p>Both have probability <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi mathvariant="normal">/</mi><mn>8</mn></mrow><annotation encoding="application/x-tex">1/8</annotation></semantics></math></span> of appearing in any particular three-flip window. Nevertheless, the expected waiting times are 14 and 8 flips, respectively.</p>
 <p>Why? Because HHH overlaps with itself. When three heads appear, that occurrence already contains the first two flips of the next potential HHH: one more head and we have another. HHT, on the other hand, has no proper prefix that is also a suffix, so a new HHT can’t begin until the last one has finished.</p>
