@@ -486,7 +486,14 @@ h3 { margin: 0 0 .65rem; font-size: 1.3rem; }
 /* Reading: a messy desk. Everything is sized in container units so the scene scales as one picture. */
 #reading { overflow-x: clip; }
 .desk { --k: 1.15; position: relative; container-type: inline-size; width: 100%; aspect-ratio: 100 / 56; }
-.desk-ring { position: absolute; left: 44cqw; top: 40cqw; width: 7cqw; height: 7cqw; border-radius: 50%; border: .5cqw solid color-mix(in srgb, var(--warm) 38%, transparent); box-shadow: 0 0 1cqw color-mix(in srgb, var(--warm) 18%, transparent); pointer-events: none; }
+.desk-ball { position: absolute; display: block; height: auto; pointer-events: none; filter: drop-shadow(.25cqw .45cqw .5cqw rgba(0,0,0,.3)); }
+.desk-pencil .lead { fill: #120e0b; }
+:root[data-theme="dark"] .desk-pencil .lead { stroke: #8d857d; stroke-width: .6; stroke-linejoin: round; }
+.desk-ball .bp { fill: #fbf7ee; stroke: #c3b8a5; stroke-width: 1.4; stroke-linejoin: round; }
+.desk-ball .bl { fill: none; stroke: #bfb39d; stroke-width: 1.2; stroke-linejoin: round; stroke-linecap: round; }
+.b1 { left: 47.5cqw; top: 40cqw; width: 8cqw; }
+.b2 { left: 7cqw; top: 43cqw; width: 9cqw; transform: rotate(115deg) scaleY(.92); }
+.b3 { left: 33cqw; top: 5cqw; width: 6.5cqw; transform: rotate(205deg) scaleX(.92); }
 .desk-pencil { position: absolute; left: 41cqw; top: 51cqw; width: 19cqw; transform: rotate(-12deg); filter: drop-shadow(.3cqw .4cqw .4cqw rgba(0,0,0,.25)); pointer-events: none; z-index: 2; }
 .cover { position: absolute; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 1.2cqw; padding: 5cqw 2cqw 0; text-align: center; text-decoration: none; color: #f3ead8;
   width: 23cqw; height: 32cqw; border-radius: .4cqw .9cqw .9cqw .4cqw; font-family: var(--display); transition: transform .28s ease, filter .28s ease;
@@ -498,7 +505,7 @@ h3 { margin: 0 0 .65rem; font-size: 1.3rem; }
 .cover-mark { position: absolute; bottom: 4cqw; width: 6cqw; color: #e6c98b; opacity: .85; }
 .cover-mark svg { display: block; width: 100%; }
 .cover-tag { position: absolute; top: 1.2cqw; right: 1.2cqw; padding: .25cqw .9cqw; border-radius: 999px; background: #f3ead8; color: #3b2a1a; font-family: var(--sans); font-size: calc(var(--k) * .85cqw); opacity: 0; transition: opacity .2s ease; }
-.cover:hover, .cover:focus-visible { filter: brightness(1.08); z-index: 4; }
+.cover:hover, .cover:focus-visible { color: #f3ead8; filter: brightness(1.08); z-index: 4; }
 .cover:hover .cover-tag, .cover:focus-visible .cover-tag { opacity: 1; }
 .book-a { --cv: var(--accent); left: 3cqw; top: 6cqw; transform: rotate(-7deg); z-index: 1; }
 .book-b { --cv: #39475a; left: 21cqw; top: 17cqw; transform: rotate(5deg); z-index: 2; }
@@ -536,7 +543,8 @@ h3 { margin: 0 0 .65rem; font-size: 1.3rem; }
   .book-a { left: 3cqw; top: 3cqw; } .book-b { left: 44cqw; top: 14cqw; }
   .paper-stack { width: 45cqw; }
   .st-a { left: 3cqw; top: 70cqw; } .st-b { left: 50cqw; top: 86cqw; }
-  .desk-ring { left: 40cqw; top: 66cqw; width: 14cqw; height: 14cqw; } .desk-pencil { left: 20cqw; top: 126cqw; width: 40cqw; }
+  .b1 { left: 4cqw; top: 133cqw; width: 14cqw; } .b2 { left: 37cqw; top: 132cqw; width: 12cqw; } .b3 { left: 84cqw; top: 2cqw; width: 12cqw; }
+  .desk-pencil { left: 20cqw; top: 126cqw; width: 40cqw; }
   .paper-note { top: 50%; padding: 2cqw; }
 }
 /* The title sits in the scene's empty top-right corner rather than on its own row. */
@@ -545,3 +553,6 @@ h3 { margin: 0 0 .65rem; font-size: 1.3rem; }
   #reading .section-head { position: absolute; right: 0; top: 1rem; width: 24%; margin: 0; }
 }
 @media (max-width: 640px) { #reading .section-head { margin-bottom: 1rem; } }
+/* The drawn cursor is the accent color, which vanishes on the red cover. */
+:root:has(.cover:hover) .cursor-dot { background: #f3ead8; }
+:root:has(.cover:hover) .cursor-ring { border-color: #f3ead8; }
