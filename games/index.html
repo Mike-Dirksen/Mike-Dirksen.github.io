@@ -30,14 +30,22 @@
       <div class="game-card-copy"><p class="meta">Probability · Order book · Market making</p><h3>Maroon Marathon</h3><p>Four horses race to 100 on hidden movement laws. Watch practice races to work out who is who, then trade contracts that pay 100 on the winner against bots that are each wrong in a different way.</p><ul class="tags"><li class="tag">Four live books</li><li class="tag">Five bot types</li><li class="tag">Risk-adjusted scoring</li></ul><a class="button game-launch" href="https://mike-dirksen.github.io/game-room/#/maroon-marathon" target="_blank" rel="noopener noreferrer">Play Maroon Marathon <span aria-hidden="true">↗</span></a></div>
     </article>
   </div></section>
-  <section class="section lab-intro"><div class="container"><div class="section-head"><div><p class="eyebrow">Bias testing &amp; training</p><h2>Bias Lab</h2></div><p>Decision-making under uncertainty, with simulated points only. Start with the assessment; the games, practice and repeat checks unlock once it is done. Progress is stored privately in your browser and is not a clinical or validated test.</p></div></div></section>
-  <section class="section bias-lab-embed" style="padding-top:0"><div class="container">
+  <section class="section lab-intro" style="padding-bottom:0"><div class="container"><h2 style="font-size:1.35rem;margin:0">Bias Lab</h2></div></section>
+  <section class="section bias-lab-embed" style="padding-top:.75rem"><div class="container">
     <iframe id="bias-lab-frame" title="Bias Lab" src="https://mike-dirksen.github.io/game-room/#/trader-bias-lab" loading="lazy" style="width:100%;height:720px;border:0;display:block;background:transparent"></iframe>
     <noscript><p><a href="https://mike-dirksen.github.io/game-room/#/trader-bias-lab">Open the Bias Lab</a></p></noscript>
   </div></section>
   <script>
   (function () {
     var f = document.getElementById("bias-lab-frame");
+    var root = document.documentElement;
+    // Pointer events inside the frame never reach this page, so park the custom cursor
+    // while the pointer is over the lab and let the browser's own cursor work there.
+    var hide = document.createElement("style");
+    hide.textContent = ".in-lab .cursor-dot,.in-lab .cursor-ring{display:none!important}";
+    document.head.appendChild(hide);
+    f.addEventListener("mouseenter", function () { root.classList.add("in-lab"); });
+    f.addEventListener("mouseleave", function () { root.classList.remove("in-lab"); });
     window.addEventListener("message", function (e) {
       if (e.source !== f.contentWindow || !e.data) return;
       if (e.data.type === "bias-lab-height" && e.data.height > 200) f.style.height = e.data.height + "px";
