@@ -549,3 +549,15 @@ h3 { margin: 0 0 .65rem; font-size: 1.3rem; }
 /* The drawn cursor is the accent color, which vanishes on the red cover. */
 :root:has(.cover:hover) .cursor-dot { background: #f3ead8; }
 :root:has(.cover:hover) .cursor-ring { border-color: #f3ead8; }
+/* Touch phones have no hover, so each summary sits beside its page instead of over it. */
+@media (hover: none) and (max-width: 640px) {
+  .desk { aspect-ratio: 100 / 197; }
+  .st-b { left: 52cqw; top: 136cqw; }
+  .paper-note { top: 9%; right: auto; width: 44cqw; padding: 2.4cqw 2.8cqw; box-shadow: 0 .3cqw .8cqw rgba(0,0,0,.14); }
+  .st-a .paper-note { left: 48cqw; }
+  .st-b .paper-note { left: -47cqw; }
+  .paper-note .tag { display: none; }
+  .paper-note p { margin: 0; line-height: 1.5; }
+  .desk-calc { left: 70cqw; top: 116.5cqw; }
+  .desk-pencil { left: 8cqw; top: 134cqw; width: 30cqw; transform: rotate(-5deg); }
+}
